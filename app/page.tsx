@@ -7,7 +7,7 @@ import { Globe, MapPin, CheckCircle2, Factory, Network, ShieldCheck, Building2, 
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 export const metadata: Metadata = {
-  title: "Home"
+  title: { absolute: "GigaCore | Red Mud to Critical Minerals" }
 };
 
 export default function HomePage() {
