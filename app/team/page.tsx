@@ -32,13 +32,6 @@ const executives = [
     background: "Leads business development across the energy infrastructure platform, driving institutional investor engagement, commercialisation strategy and strategic partnerships. Former executive leader at Verdigris, EMC and SAP with experience spanning global go-to-market strategy and enterprise technology platforms. MBA, The Wharton School; MS Engineering, Stanford University.",
   },
   {
-    name: "Ajeet Saran",
-    role: "Head of Projects & Operations",
-    tags: ["Logistics & Mining", "Government Liaison", "Scale Execution"],
-    quote: "Brings deep expertise in large-scale industrial project execution, operations management and government liaison.",
-    background: "30+ years of industrial leadership across manufacturing, operations, logistics and regulatory interface. Spent nearly 25 years at Tata Steel in senior roles spanning mining, power, sales and supply chain. Brings deep expertise in large-scale industrial project execution, operations management and government liaison; BE Electrical Engineering, IIT-BHU; PG Supply Chain, XLRI.",
-  },
-  {
     name: "Gautam Ghosh",
     role: "Director Finance",
     tags: ["Financial Governance", "Taxation & Structuring", "Market Entry"],
